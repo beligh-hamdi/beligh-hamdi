@@ -45,21 +45,6 @@ Senior Java Developer with 11+ years of experience building enterprise back-end 
 - Established quality gates with SonarQube and ArchUnit, backed by unit and integration tests.
 - Drove DevSecOps practices by remediating vulnerabilities flagged by Nexus IQ, Dependency-Track, Polaris and Prisma Cloud.
 
-## 💼 Experience
-
-| Period | Role | Company |
-|---|---|---|
-| 12/2022 – Present | Senior Java Developer | Intact Financial Corporation |
-| 04/2021 – 12/2022 | Full Stack Developer (Java, Angular) | TEKsystems, client Intact Financial |
-| 04/2020 – 04/2021 | Full Stack Developer (Java, Angular) | R3D Conseil / Alithya, client Vidéotron |
-| 09/2018 – 03/2020 | Full Stack Developer (Java, Spring Boot, Angular) | ITIZEN, Paris |
-| 09/2015 – 08/2018 | Full Stack Developer (Java, Spring Boot, Kafka) | Influans (now Ogury), Paris and Tunis |
-
-## 🎓 Education
-
-- **Engineering Degree in Computer Science**, ESPRIT, Tunis (2015)
-- **DUT in Information and Communication Technology**, Institut Supérieur d'Informatique, Ariana (2006)
-
 ## 📫 Let's Connect
 
 I'm open to **Senior Java** and **Java / Angular Full Stack** roles in Greater Montreal.
