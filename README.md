@@ -49,5 +49,6 @@ Senior Java Developer with 11+ years of experience building enterprise back-end 
 
 I'm open to **Senior Java** and **Java / Angular Full Stack** roles in Greater Montreal.
 
+[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://beligh-hamdi.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/beligh)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:beligh.hamdi@gmail.com)
