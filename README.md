@@ -4,12 +4,11 @@
 
 ### Senior Java Developer · Full Stack (Java & Angular) · Montreal, QC
 
-![Java](https://img.shields.io/badge/Java-17%20%7C%2021-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Java](https://img.shields.io/badge/Java-17%20%7C%2021%20%7C%2025-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3%20%7C%204-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AI](https://img.shields.io/badge/AI--Assisted%20Dev-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)
 
 </div>
 
@@ -20,7 +19,7 @@
 Senior Java Developer with 11+ years of experience building enterprise back-end systems, microservices and REST APIs, and full stack applications with Angular. I cover the full lifecycle: design, delivery, testing, CI/CD and production support.
 
 - 🏢 **Currently:** Senior Java Developer at Intact Financial Corporation, Montreal
-- 🔭 **Focus:** Java 17/21, Spring Boot 3, event-driven architecture with Apache Kafka, cloud-native services on OpenShift and Kubernetes
+- 🔭 **Focus:** Java 17/21/25, Spring Boot 3 and 4, event-driven architecture with Apache Kafka, cloud-native services on OpenShift and Kubernetes
 - 🤖 **Exploring:** AI-assisted development (GitHub Copilot, Claude, Gemini) for code generation, refactoring and test automation
 - 🌍 **Languages:** French and English, fully bilingual
 
@@ -29,12 +28,13 @@ Senior Java Developer with 11+ years of experience building enterprise back-end 
 | Category | Technologies |
 |---|---|
 | **Languages** | Java (8 to 25), TypeScript, SQL |
-| **Back End** | Spring Boot, Spring Cloud, Spring Data JPA, Hibernate, REST / OpenAPI, SOAP |
+| **Back End** | Spring Boot 3 and 4, Spring Cloud, Spring Data JPA, Hibernate, REST / OpenAPI, SOAP |
 | **Messaging** | Apache Kafka, asynchronous processing, multithreading |
 | **Front End** | Angular, AngularJS, TypeScript, Angular Material |
 | **Data** | PostgreSQL, Oracle, MongoDB, Elasticsearch |
-| **Cloud & DevOps** | Docker, Kubernetes, Red Hat OpenShift, Jenkins, Maven, Git |
+| **Cloud & DevOps** | AWS, Docker, Kubernetes, Red Hat OpenShift, Jenkins, Maven, Git |
 | **Testing & Quality** | JUnit 5, Mockito, Testcontainers, WireMock, Cucumber (BDD), SonarQube, ArchUnit |
+| **AI-Assisted Development** | GitHub Copilot, Claude, Gemini, Devin, ChatGPT, prompt engineering, agentic workflows, MCP, RAG |
 | **Security** | Nexus IQ, Dependency-Track, Polaris, Prisma Cloud, SCA and vulnerability remediation |
 
 ## 🚀 Highlights
